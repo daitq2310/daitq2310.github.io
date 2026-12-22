@@ -1,7 +1,7 @@
 # Dai Trinh
 
-Independent iOS Developer  
-Nhà phát triển ứng dụng iOS độc lập
+Independent Mobile Developer  
+Nhà phát triển ứng dụng di động độc lập
 
 ---
 
